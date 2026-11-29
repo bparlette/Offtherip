@@ -71,6 +71,7 @@
 | 73 | 2026-11-25 | Pokémon Delta Reign |  |  |  |
 | 74 | 2026-11-26 | TCG DBS Fusion World Saiyan’s Pride |  |  |  |
 | 75 | 2026-11-27 | One Piece Heroines Edition Vol. 2 |  |  |  |
+| 76 | 2026-11-28 | TCG Gundam Stardust Trails |  |  |  |
 <!-- 
   INSTRUCTIONS FOR AI / SCRIPTS:
   This file is the source of truth for verdict data.

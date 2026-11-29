@@ -1,6 +1,6 @@
 {
   "series": "Daily Pack Verdict",
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "note": "Results for Days 17-23 are inferred from the video titles ('7 losses in a row' on Day 23). cost/value are null until Clayton supplies the numbers (see scripts/import-verdicts-csv.mjs).",
   "entries": [
     {
@@ -661,6 +661,17 @@
       "game": "One Piece",
       "product": "Heroines Edition Vol. 2",
       "videoId": "4Z8zmkD6VZ8",
+      "result": null,
+      "resultSource": "needs-input",
+      "cost": null,
+      "value": null
+    },
+    {
+      "day": 76,
+      "date": "2026-11-28",
+      "game": "TCG",
+      "product": "Gundam Stardust Trails",
+      "videoId": "K9V3bXJ_BCE",
       "result": null,
       "resultSource": "needs-input",
       "cost": null,
