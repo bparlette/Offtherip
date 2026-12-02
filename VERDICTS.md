@@ -74,6 +74,7 @@
 | 76 | 2026-11-28 | TCG Gundam Stardust Trails |  |  |  |
 | 77 | 2026-11-29 | Yu-Gi-Oh ! Soulburning Volcano |  |  |  |
 | 78 | 2026-11-30 | Pokémon Delta Reign |  |  |  |
+| 79 | 2026-12-01 | One Piece The Dominance of God |  |  |  |
 <!-- 
   INSTRUCTIONS FOR AI / SCRIPTS:
   This file is the source of truth for verdict data.

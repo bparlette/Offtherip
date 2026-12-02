@@ -1,6 +1,6 @@
 {
   "series": "Daily Pack Verdict",
-  "updated": "2026-11-30",
+  "updated": "2026-12-02",
   "note": "Results for Days 17-23 are inferred from the video titles ('7 losses in a row' on Day 23). cost/value are null until Clayton supplies the numbers (see scripts/import-verdicts-csv.mjs).",
   "entries": [
     {
@@ -694,6 +694,17 @@
       "game": "Pokémon",
       "product": "Delta Reign",
       "videoId": "wp4z3DjnTLA",
+      "result": null,
+      "resultSource": "needs-input",
+      "cost": null,
+      "value": null
+    },
+    {
+      "day": 79,
+      "date": "2026-12-01",
+      "game": "One Piece",
+      "product": "The Dominance of God",
+      "videoId": "JwIuMK6-PG8",
       "result": null,
       "resultSource": "needs-input",
       "cost": null,
