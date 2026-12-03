@@ -1,6 +1,6 @@
 {
   "series": "Daily Pack Verdict",
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "note": "Results for Days 17-23 are inferred from the video titles ('7 losses in a row' on Day 23). cost/value are null until Clayton supplies the numbers (see scripts/import-verdicts-csv.mjs).",
   "entries": [
     {
@@ -705,6 +705,17 @@
       "game": "One Piece",
       "product": "The Dominance of God",
       "videoId": "JwIuMK6-PG8",
+      "result": null,
+      "resultSource": "needs-input",
+      "cost": null,
+      "value": null
+    },
+    {
+      "day": 80,
+      "date": "2026-12-02",
+      "game": "TCG",
+      "product": "MTG Marvel Super Heroes",
+      "videoId": "xbZx8sVV8Ko",
       "result": null,
       "resultSource": "needs-input",
       "cost": null,
