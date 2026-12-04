@@ -76,6 +76,7 @@
 | 78 | 2026-11-30 | Pokémon Delta Reign |  |  |  |
 | 79 | 2026-12-01 | One Piece The Dominance of God |  |  |  |
 | 80 | 2026-12-02 | TCG MTG Marvel Super Heroes |  |  |  |
+| 81 | 2026-12-03 | TCG Gundam Phantom Aria |  |  |  |
 <!-- 
   INSTRUCTIONS FOR AI / SCRIPTS:
   This file is the source of truth for verdict data.
