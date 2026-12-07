@@ -35,7 +35,7 @@
 | 37 | 2026-10-20 | TCG Gundam Freedom Ascension |  |  |  |
 | 38 | 2026-10-21 | Union Arena One Punch Man |  |  |  |
 | 39 | 2026-10-22 | TCG UniVersus Tekken 8 |  |  |  |
-| 40 | 2026-10-23 | TCG DBS Fusion World New Adventure |  |  |  |
+| 40 | 2026-10-23 | TCG DBS Fusion World New Adventure | loss | 60.08 |  |
 | 41 | 2026-10-24 | Pokémon Nihil Zero |  |  |  |
 | 42 | 2026-10-25 | TCG Gundam Phantom Aria |  |  |  |
 | 43 | 2026-10-26 | Union Arena Jujutsu Kaisen Vol. 2 |  |  |  |
@@ -78,6 +78,7 @@
 | 80 | 2026-12-02 | TCG MTG Marvel Super Heroes |  |  |  |
 | 81 | 2026-12-03 | TCG Gundam Phantom Aria |  |  |  |
 | 82 | 2026-12-04 | Pokémon Delta Reign |  |  |  |
+| 83 | 2026-12-07 | TCG DBS Fusion World Brightness of Hope |  |  |  |
 <!-- 
   INSTRUCTIONS FOR AI / SCRIPTS:
   This file is the source of truth for verdict data.

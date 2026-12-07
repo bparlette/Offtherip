@@ -1,6 +1,6 @@
 {
   "series": "Daily Pack Verdict",
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "note": "Results for Days 17-23 are inferred from the video titles ('7 losses in a row' on Day 23). cost/value are null until Clayton supplies the numbers (see scripts/import-verdicts-csv.mjs).",
   "entries": [
     {
@@ -268,10 +268,12 @@
       "game": "TCG",
       "product": "DBS Fusion World New Adventure",
       "videoId": "crqP7Nu67Rk",
-      "result": null,
-      "resultSource": "needs-input",
-      "cost": null,
-      "value": null
+      "result": "loss",
+      "resultSource": "auto",
+      "cost": 60.08,
+      "value": null,
+      "costSource": "Walmart (https://www.walmart.com/search?q=TCG%20DBS%20Fusion%20World%20New%20Adventure)",
+      "net": -60.08
     },
     {
       "day": 41,
@@ -738,6 +740,17 @@
       "game": "Pokémon",
       "product": "Delta Reign",
       "videoId": "x7y0QNEFG0w",
+      "result": null,
+      "resultSource": "needs-input",
+      "cost": null,
+      "value": null
+    },
+    {
+      "day": 83,
+      "date": "2026-12-07",
+      "game": "TCG",
+      "product": "DBS Fusion World Brightness of Hope",
+      "videoId": "uq05H6m0Qjc",
       "result": null,
       "resultSource": "needs-input",
       "cost": null,
