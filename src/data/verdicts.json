@@ -1,6 +1,6 @@
 {
   "series": "Daily Pack Verdict",
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "note": "Results for Days 17-23 are inferred from the video titles ('7 losses in a row' on Day 23). cost/value are null until Clayton supplies the numbers (see scripts/import-verdicts-csv.mjs).",
   "entries": [
     {
@@ -269,10 +269,10 @@
       "product": "DBS Fusion World New Adventure",
       "videoId": "crqP7Nu67Rk",
       "result": "loss",
-      "resultSource": "auto",
+      "resultSource": "manual",
       "cost": 60.08,
       "value": null,
-      "costSource": "Walmart (https://www.walmart.com/search?q=TCG%20DBS%20Fusion%20World%20New%20Adventure)",
+      "costSource": "manual",
       "net": -60.08
     },
     {
@@ -751,6 +751,17 @@
       "game": "TCG",
       "product": "DBS Fusion World Brightness of Hope",
       "videoId": "uq05H6m0Qjc",
+      "result": null,
+      "resultSource": "needs-input",
+      "cost": null,
+      "value": null
+    },
+    {
+      "day": 84,
+      "date": "2026-12-08",
+      "game": "TCG",
+      "product": "Final Fantasy TCG Memories of Life",
+      "videoId": "g_f-slgo9tA",
       "result": null,
       "resultSource": "needs-input",
       "cost": null,
