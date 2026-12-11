@@ -1,6 +1,6 @@
 {
   "series": "Daily Pack Verdict",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "note": "Results for Days 17-23 are inferred from the video titles ('7 losses in a row' on Day 23). cost/value are null until Clayton supplies the numbers (see scripts/import-verdicts-csv.mjs).",
   "entries": [
     {
@@ -773,6 +773,17 @@
       "game": "TCG",
       "product": "MTG Reality Fracture",
       "videoId": "f-BG2J7r4xM",
+      "result": null,
+      "resultSource": "needs-input",
+      "cost": null,
+      "value": null
+    },
+    {
+      "day": 86,
+      "date": "2026-12-10",
+      "game": "TCG",
+      "product": "MTG The Hobbit",
+      "videoId": "GMjmBwu3F7s",
       "result": null,
       "resultSource": "needs-input",
       "cost": null,

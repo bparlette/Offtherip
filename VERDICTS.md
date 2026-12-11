@@ -81,6 +81,7 @@
 | 83 | 2026-12-07 | TCG DBS Fusion World Brightness of Hope |  |  |  |
 | 84 | 2026-12-08 | TCG Final Fantasy TCG Memories of Life |  |  |  |
 | 85 | 2026-12-09 | TCG MTG Reality Fracture |  |  |  |
+| 86 | 2026-12-10 | TCG MTG The Hobbit |  |  |  |
 <!-- 
   INSTRUCTIONS FOR AI / SCRIPTS:
   This file is the source of truth for verdict data.
