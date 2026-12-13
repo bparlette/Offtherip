@@ -1,48 +1,60 @@
 {
  "source": "youtube-rss",
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "videos": [
+  {
+   "id": "P5MrnIYw4YQ",
+   "title": "The Mewtwo SIR Everyone Saw Yesterday 🔥 #pokemon #tcg #shorts",
+   "published": "2026-12-12",
+   "views": 177
+  },
+  {
+   "id": "dzEsMs08H2g",
+   "title": "152K People Watched This $205 Mason Miller Auto Get Pulled 👀 #sportscards #packopening #shorts",
+   "published": "2026-12-12",
+   "views": 226
+  },
   {
    "id": "p5NNhQLZNBQ",
    "title": "Pokémon Delta Reign Pack Opening | 6 PACKS, 6 BUSTS! | Daily Pack Verdict Day 87 #shorts",
    "published": "2026-12-11",
-   "views": 713
+   "views": 1064
   },
   {
    "id": "gCWQZSdpehE",
    "title": "2026 Topps Chrome Football PACK BATTLE FINALE! Cruising to Victory?! vs. @RippinPacks4you #shorts",
    "published": "2026-12-11",
-   "views": 197
+   "views": 256
   },
   {
    "id": "GMjmBwu3F7s",
    "title": "MTG The Hobbit Pack Opening | BACK-TO-BACK WINS! | Daily Pack Verdict Day 86 #shorts",
    "published": "2026-12-10",
-   "views": 384
+   "views": 392
   },
   {
    "id": "gnrEVNr5Zgs",
    "title": "2026 Topps Chrome Football PACK BATTLE Day 4! 🔥 I’ve Taken the Lead! vs. @RippinPacks4you #shorts",
    "published": "2026-12-10",
-   "views": 277
+   "views": 280
   },
   {
    "id": "f-BG2J7r4xM",
    "title": "MTG Reality Fracture Pack Opening | LOSING STREAK ENDS! | Daily Pack Verdict Day 85 #shorts",
    "published": "2026-12-09",
-   "views": 415
+   "views": 418
   },
   {
    "id": "SbEw1uHPw58",
    "title": "2026 Topps Chrome Football PACK BATTLE Day 3! 🔥 Too Close to Call! vs. @RippinPacks4you #shorts",
    "published": "2026-12-09",
-   "views": 220
+   "views": 222
   },
   {
    "id": "g_f-slgo9tA",
    "title": "Final Fantasy TCG Memories of Life Pack Opening | 3 STRAIGHT LOSSES! | Daily Pack Verdict Day 84",
    "published": "2026-12-08",
-   "views": 266
+   "views": 272
   },
   {
    "id": "biQYIBCAeFY",
@@ -60,7 +72,7 @@
    "id": "xXCT1-9vsg0",
    "title": "2026 Topps Chrome Football Hanger Box | UP OR DOWN Week 22 – $230 PROFIT + GIVEAWAY! 🏈🎁#shorts",
    "published": "2026-12-07",
-   "views": 179
+   "views": 185
   },
   {
    "id": "joO1W8aKqD4",
@@ -78,19 +90,7 @@
    "id": "NTqyvu1a-QI",
    "title": "2026 Topps Chrome Football Blaster Opening! 🔥 Part 1 + FREE MEGA BOX GIVEAWAY! 🎁 #shorts",
    "published": "2026-12-04",
-   "views": 280
-  },
-  {
-   "id": "TylJRryCbPI",
-   "title": "Gundam Phantom Aria Pack Opening | BACK-TO-BACK WINS! 🔥 | Daily Pack Verdict Day 81 #shorts",
-   "published": "2026-12-03",
-   "views": 63
-  },
-  {
-   "id": "AsdPPGyyj7E",
-   "title": "2025-26 Topps Stadium Club Basketball Blaster Box Opening! 🃏 Is the Joker on Us?",
-   "published": "2026-12-03",
-   "views": 122
+   "views": 282
   }
  ]
 }
