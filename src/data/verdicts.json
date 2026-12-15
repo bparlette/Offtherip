@@ -1,6 +1,6 @@
 {
   "series": "Daily Pack Verdict",
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "note": "Results for Days 17-23 are inferred from the video titles ('7 losses in a row' on Day 23). cost/value are null until Clayton supplies the numbers (see scripts/import-verdicts-csv.mjs).",
   "entries": [
     {
@@ -795,6 +795,17 @@
       "game": "Pokémon",
       "product": "Delta Reign",
       "videoId": "p5NNhQLZNBQ",
+      "result": null,
+      "resultSource": "needs-input",
+      "cost": null,
+      "value": null
+    },
+    {
+      "day": 88,
+      "date": "2026-12-14",
+      "game": "TCG",
+      "product": "MTG Teenage Mutant Ninja Turtles",
+      "videoId": "LKXtTHKqUes",
       "result": null,
       "resultSource": "needs-input",
       "cost": null,
